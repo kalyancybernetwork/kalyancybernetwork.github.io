@@ -1,3 +1,18 @@
+<style>
+  .md-main {
+    background: #090c12 !important;
+  }
+  .md-typeset h1 {
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    letter-spacing: 0.5px;
+  }
+  .md-typeset .grid.cards > ul > li {
+    background-color: #111622 !important;
+    border: 1px solid rgba(0, 212, 255, 0.22) !important;
+  }
+</style>
+
 # My Networking Stories
 
 Field deployments, real-world challenges, and fixes shared safely to help fellow learners.
