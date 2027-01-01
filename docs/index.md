@@ -85,3 +85,13 @@ hide:
     [:octicons-arrow-right-24: Open My Networking Stories](stories/index.md)
 
 </div>
+
+<div class="grid cards" markdown>
+
+-   :material-earth:{ .lg .middle } **General Networking**
+
+    ---
+
+    [:octicons-arrow-right-24: Open General Networking](general-networking/index.md)
+
+</div>

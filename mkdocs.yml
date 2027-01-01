@@ -43,3 +43,8 @@ nav:
   - My Networking Stories:
       - stories/index.md
       - Story Template: stories/story-template.md
+  - General Networking:
+      - general-networking/index.md
+      - Documents & Notes: general-networking/documents.md
+      - Useful Links & KB: general-networking/links-kb.md
+      - Videos: general-networking/videos.md
