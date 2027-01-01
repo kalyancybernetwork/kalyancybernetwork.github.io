@@ -91,6 +91,16 @@ To stay ahead of production challenges, I regularly build and test multi-vendor 
 
 I believe strong cybersecurity is impossible without mastering core networking first. I created **Kalyan Cyber Networks** as an open-source knowledge hub to document my day-to-day technical learnings, sanitized configuration runbooks, real-world troubleshooting insights, and lab walkthroughs—so fellow learners can build deep, practical engineering skills step by step.
 
+
+---
+
+## Connect With Me
+
+* **LinkedIn:** [Kalyan Reddy Marudi](https://www.linkedin.com/in/kalyanreddymarudii077/) — *Professional network, certifications & career updates*
+* **GitHub:** [kalyancybernetwork](https://github.com) — *Open-source documentation & repositories*
+* **Instagram (Tech & Networking Page):** [@kalyancybernetworks](https://instagram.com) — *Daily networking notes, firewall labs & video bites*
+* **Instagram (Personal):** [@urstruely_kalyann](https://instagram.com) — *Personal profile & everyday updates*
+
 <div align="center" style="margin-top: 40px; opacity: 0.75; font-size: 0.85rem;">
   <strong>Kalyan Cyber Networks</strong>
 </div>
