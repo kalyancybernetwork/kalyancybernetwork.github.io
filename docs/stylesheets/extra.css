@@ -58,3 +58,13 @@
   font-weight: 800;
   font-size: 1.05rem;
 }
+
+/* Force thick, heavy headings with strong contrast */
+.md-typeset h1 {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 900 !important;
+  font-size: 2.2rem !important;
+  letter-spacing: -0.5px;
+  color: #ffffff !important;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.85);
+}

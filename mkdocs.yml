@@ -1,6 +1,9 @@
 site_name: Kalyan Cyber Networks
 theme:
   name: material
+  font:
+    text: Inter
+    code: JetBrains Mono
   custom_dir: overrides
   logo: assets/logo.jpeg
   favicon: assets/logo.jpeg
