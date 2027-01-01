@@ -40,3 +40,6 @@ nav:
       - Documents: routing/documents.md
       - Configurational Commands: routing/commands.md
       - Video Bites: routing/video-bites.md
+  - My Networking Stories:
+      - stories/index.md
+      - Story Template: stories/story-template.md

@@ -75,3 +75,13 @@ hide:
     [:octicons-arrow-right-24: Open Routing](routing/index.md)
 
 </div>
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-variant:{ .lg .middle } **My Networking Stories**
+
+    ---
+
+    [:octicons-arrow-right-24: Open My Networking Stories](stories/index.md)
+
+</div>
