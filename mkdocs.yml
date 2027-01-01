@@ -1,0 +1,42 @@
+site_name: Kalyan Cyber Networks
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/logo.jpeg
+  favicon: assets/logo.jpeg
+  palette:
+    scheme: slate
+    primary: black
+    accent: cyan
+  features:
+    - content.code.copy
+    - navigation.tabs
+    - navigation.indexes
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Firewalls:
+      - firewalls/index.md
+      - Documents: firewalls/documents.md
+      - Configurational Commands: firewalls/commands.md
+      - Video Bites: firewalls/video-bites.md
+  - Switching:
+      - switching/index.md
+      - Documents: switching/documents.md
+      - Configurational Commands: switching/commands.md
+      - Video Bites: switching/video-bites.md
+  - Routing:
+      - routing/index.md
+      - Documents: routing/documents.md
+      - Configurational Commands: routing/commands.md
+      - Video Bites: routing/video-bites.md

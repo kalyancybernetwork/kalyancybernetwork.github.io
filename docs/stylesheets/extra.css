@@ -1,0 +1,44 @@
+/* Enlarge the header logo and round it cleanly */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 3.2rem;
+  width: 3.2rem;
+  border-radius: 50%;
+}
+
+/* Enlarge the site title font next to the logo */
+.md-header__topic .md-ellipsis {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Slightly increase overall page body text size for easier reading */
+.md-typeset {
+  font-size: 0.9rem;
+}
+
+/* Brighter background with a light tint so text stays readable */
+.md-main {
+  background-image: linear-gradient(rgba(10, 14, 24, 0.28), rgba(10, 14, 24, 0.28)), url("../assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Keep main body text bright white for strong contrast over blue */
+.md-typeset,
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-nav__link {
+  color: #ffffff;
+}
+
+/* Lighter translucent glass effect on cards */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  background-color: rgba(15, 22, 38, 0.58);
+  backdrop-filter: blur(6px);
+  border-color: rgba(255, 255, 255, 0.18);
+}
