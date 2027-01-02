@@ -30,7 +30,9 @@ nav:
   - Home: index.md
   - Firewalls:
       - firewalls/index.md
-      - Documents: firewalls/documents.md
+      - Documents:
+          - firewalls/documents.md
+          - PA-440 HA Firmware Upgrade: firewalls/pa440-ha-upgrade.md
       - Configurational Commands: firewalls/commands.md
       - Video Bites: firewalls/video-bites.md
   - Switching:
