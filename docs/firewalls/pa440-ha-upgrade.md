@@ -42,6 +42,7 @@ Upgrading an Active/Passive High Availability (HA) firewall pair allows network 
 
 ### Step 2: Export Full Backups on Both Firewalls
 Perform these steps on **both** `PA-440-HA1` and `PA-440-HA2`:
+
 1. Navigate to **Device > Setup > Operations > Configuration Management**.
 2. Click **Export device state** and save the `.tgz` bundle externally.
    * *Why:* Unlike a standard XML config, Device State includes your running configuration plus certificates, keys, and local authentication data required for full disaster recovery.
@@ -126,6 +127,7 @@ Perform these steps on **both** `PA-440-HA1` and `PA-440-HA2`:
 ## 8. Rollback Procedure
 
 If an issue occurs during or after the upgrade:
+
 * **Failure during `HA2` upgrade:** `HA1` remains active on `11.1.16-h2` with zero user impact. Re-install `11.1.16-h2` on `HA2` via **Device > Software** and reboot.
 * **Failure after failing over to `HA2`:** Click **Make local device functional** on `HA1`, then click **Suspend local device for high availability** on `HA2` to fail traffic back to `HA1` on `11.1.16-h2`. Downgrade `HA2` to `11.1.16-h2` and reboot.
 * **Config Restore (if needed):** Load the pre-change snapshot via **Device > Setup > Operations > Load named configuration snapshot**, commit, and verify **Running Config: Synchronized**.
