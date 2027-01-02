@@ -1,0 +1,2031 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../documents/">
+      
+      
+        <link rel="next" href="../commands/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/logo.jpeg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+  <title>Kalyan Cyber Networks</title>
+
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#palo-alto-networks-pa-440-activepassive-ha-firmware-upgrade-guide-zero-outage-method" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Kalyan Cyber Networks" class="md-header__button md-logo" aria-label="Kalyan Cyber Networks" data-md-component="logo">
+      
+  <img src="../../assets/logo.jpeg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Kalyan Cyber Networks
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              PA-440 HA Firmware Upgrade
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Firewalls
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../switching/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Switching
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../routing/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Routing
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../stories/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  My Networking Stories
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../general-networking/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  General Networking
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about-author/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  About Author
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Kalyan Cyber Networks" class="md-nav__button md-logo" aria-label="Kalyan Cyber Networks" data-md-component="logo">
+      
+  <img src="../../assets/logo.jpeg" alt="logo">
+
+    </a>
+    Kalyan Cyber Networks
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Firewalls
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Firewalls
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documents
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Documents
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Firewall Documents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PA-440 HA Firmware Upgrade
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PA-440 HA Firmware Upgrade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-overview-architecture-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Overview &amp; Architecture Concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Overview &amp; Architecture Concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-upgrade-the-passive-firewall-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why Upgrade the Passive Firewall First?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#direct-maintenance-patch-vs-major-release-jump" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Direct Maintenance Patch vs. Major Release Jump
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-lab-reference-topology-sanitized" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Lab / Reference Topology (Sanitized)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-phase-1-pre-change-health-check-backups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Phase 1: Pre-Change Health Check &amp; Backups
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Phase 1: Pre-Change Health Check &amp; Backups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-verify-ha-health-sync-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Verify HA Health &amp; Sync Status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-export-full-backups-on-both-firewalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Export Full Backups on Both Firewalls
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-verify-master-key-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Verify Master Key Status
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-phase-2-prepare-pan-os-image-disable-ha-preemption" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Phase 2: Prepare PAN-OS Image &amp; Disable HA Preemption
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Phase 2: Prepare PAN-OS Image &amp; Disable HA Preemption">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-disable-preemptive-election-temporarily" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Disable Preemptive Election Temporarily
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-refresh-software-catalog-download-target-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Refresh Software Catalog &amp; Download Target Image
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-phase-3-upgrade-passive-firewall-pa-440-ha2-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Phase 3: Upgrade Passive Firewall (PA-440-HA2) First
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-phase-4-controlled-failover-upgrade-primary-firewall-pa-440-ha1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Phase 4: Controlled Failover &amp; Upgrade Primary Firewall (PA-440-HA1)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Phase 4: Controlled Failover &amp; Upgrade Primary Firewall (PA-440-HA1)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-gracefully-suspend-pa-440-ha1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Gracefully Suspend PA-440-HA1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-verify-production-traffic-on-pa-440-ha2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Verify Production Traffic on PA-440-HA2
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-install-reboot-pa-440-ha1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Install &amp; Reboot PA-440-HA1
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-phase-5-restore-functional-state-post-upgrade-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Phase 5: Restore Functional State &amp; Post-Upgrade Verification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Phase 5: Restore Functional State &amp; Post-Upgrade Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-verification-checklist-dashboard-high-availability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final Verification Checklist (Dashboard &gt; High Availability)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-rollback-procedure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Rollback Procedure
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configurational Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../video-bites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Video Bites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../switching/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Switching
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Switching
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../switching/documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../switching/commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configurational Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../switching/video-bites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Video Bites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../routing/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Routing
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Routing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../routing/documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../routing/commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configurational Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../routing/video-bites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Video Bites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../stories/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    My Networking Stories
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    My Networking Stories
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../stories/story-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Story Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../general-networking/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    General Networking
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    General Networking
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general-networking/documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documents & Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general-networking/links-kb/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Useful Links & KB
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general-networking/videos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Videos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about-author/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About Author
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-overview-architecture-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Overview &amp; Architecture Concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Overview &amp; Architecture Concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-upgrade-the-passive-firewall-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why Upgrade the Passive Firewall First?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#direct-maintenance-patch-vs-major-release-jump" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Direct Maintenance Patch vs. Major Release Jump
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-lab-reference-topology-sanitized" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Lab / Reference Topology (Sanitized)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-phase-1-pre-change-health-check-backups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Phase 1: Pre-Change Health Check &amp; Backups
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Phase 1: Pre-Change Health Check &amp; Backups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-verify-ha-health-sync-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Verify HA Health &amp; Sync Status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-export-full-backups-on-both-firewalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Export Full Backups on Both Firewalls
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-verify-master-key-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Verify Master Key Status
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-phase-2-prepare-pan-os-image-disable-ha-preemption" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Phase 2: Prepare PAN-OS Image &amp; Disable HA Preemption
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Phase 2: Prepare PAN-OS Image &amp; Disable HA Preemption">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-disable-preemptive-election-temporarily" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Disable Preemptive Election Temporarily
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-refresh-software-catalog-download-target-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Refresh Software Catalog &amp; Download Target Image
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-phase-3-upgrade-passive-firewall-pa-440-ha2-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Phase 3: Upgrade Passive Firewall (PA-440-HA2) First
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-phase-4-controlled-failover-upgrade-primary-firewall-pa-440-ha1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Phase 4: Controlled Failover &amp; Upgrade Primary Firewall (PA-440-HA1)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Phase 4: Controlled Failover &amp; Upgrade Primary Firewall (PA-440-HA1)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-gracefully-suspend-pa-440-ha1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Gracefully Suspend PA-440-HA1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-verify-production-traffic-on-pa-440-ha2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Verify Production Traffic on PA-440-HA2
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-install-reboot-pa-440-ha1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Install &amp; Reboot PA-440-HA1
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-phase-5-restore-functional-state-post-upgrade-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Phase 5: Restore Functional State &amp; Post-Upgrade Verification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Phase 5: Restore Functional State &amp; Post-Upgrade Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-verification-checklist-dashboard-high-availability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final Verification Checklist (Dashboard &gt; High Availability)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-rollback-procedure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Rollback Procedure
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="palo-alto-networks-pa-440-activepassive-ha-firmware-upgrade-guide-zero-outage-method">Palo Alto Networks PA-440 Active/Passive HA Firmware Upgrade Guide (Zero-Outage Method)</h1>
+<ul>
+<li><strong>Author:</strong> Kalyan (<code>kalyancybernetworks</code>)</li>
+<li><strong>Target Platform:</strong> Palo Alto Networks PA-440 (Active/Passive High Availability Pair)</li>
+<li><strong>Upgrade Scenario:</strong> Same-Series Maintenance Patch (e.g., PAN-OS <code>11.1.16-h2</code> -&gt; <code>11.1.16-h8</code>)</li>
+<li><strong>Expected Impact:</strong> Minimal (~2–5 second failover blip during controlled HA switchover)</li>
+</ul>
+<hr />
+<h2 id="1-overview-architecture-concepts">1. Overview &amp; Architecture Concepts</h2>
+<p>Upgrading an Active/Passive High Availability (HA) firewall pair allows network engineers to apply critical stability patches without taking the site offline.</p>
+<h3 id="why-upgrade-the-passive-firewall-first">Why Upgrade the Passive Firewall First?</h3>
+<ul>
+<li><strong>Zero-Risk Validation:</strong> Upgrading the Passive peer first lets you verify that the new PAN-OS image installs cleanly, boots properly, and synchronizes configuration before any live production traffic hits it.</li>
+<li><strong>Controlled Failover:</strong> Once the Passive unit is running the target firmware, you manually suspend the Active unit so traffic fails over cleanly in ~1–3 seconds (via session sync and Gratuitous ARP) rather than waiting for an abrupt reboot drop.</li>
+<li><strong>Clean Rollback:</strong> If an issue arises on the Passive unit during installation, production traffic remains completely unaffected on the Active unit.</li>
+</ul>
+<h3 id="direct-maintenance-patch-vs-major-release-jump">Direct Maintenance Patch vs. Major Release Jump</h3>
+<ul>
+<li><strong>Direct Patch (Same Series, e.g., <code>11.1.16-h2</code> -&gt; <code>11.1.16-h8</code>):</strong> Hotfixes in PAN-OS are cumulative. Moving within the same <code>11.1</code> series requires no intermediate base image and only <strong>1 reboot per firewall</strong>.</li>
+<li><strong>Major Release Jump (e.g., <code>11.1</code> -&gt; <code>11.2</code> or <code>12.1</code>):</strong> Requires downloading and installing intermediate base images (<code>11.2.0</code>, <code>12.1.0</code>), resulting in <strong>2–3 reboots per firewall</strong> and a much longer maintenance window.</li>
+</ul>
+<hr />
+<h2 id="2-lab-reference-topology-sanitized">2. Lab / Reference Topology (Sanitized)</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Role</th>
+<th style="text-align: left;">Hostname</th>
+<th style="text-align: left;">Management IP</th>
+<th style="text-align: left;">Initial HA State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Primary Firewall</strong></td>
+<td style="text-align: left;"><code>PA-440-HA1</code></td>
+<td style="text-align: left;"><code>192.168.10.11</code></td>
+<td style="text-align: left;">Active</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Secondary Firewall</strong></td>
+<td style="text-align: left;"><code>PA-440-HA2</code></td>
+<td style="text-align: left;"><code>192.168.10.12</code></td>
+<td style="text-align: left;">Passive</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-phase-1-pre-change-health-check-backups">3. Phase 1: Pre-Change Health Check &amp; Backups</h2>
+<h3 id="step-1-verify-ha-health-sync-status">Step 1: Verify HA Health &amp; Sync Status</h3>
+<ol>
+<li>Log in to the Active firewall (<code>PA-440-HA1</code> – <code>192.168.10.11</code>).</li>
+<li>Navigate to <strong>Dashboard &gt; High Availability</strong> and confirm:</li>
+<li><strong>Local (HA1):</strong> Active | <strong>Peer (HA2):</strong> Passive</li>
+<li><strong>Running Config:</strong> Synchronized (Green)</li>
+<li><strong>HA1 / HA2 / Heartbeat Backup Links:</strong> All Up (Green)</li>
+</ol>
+<h3 id="step-2-export-full-backups-on-both-firewalls">Step 2: Export Full Backups on Both Firewalls</h3>
+<p>Perform these steps on <strong>both</strong> <code>PA-440-HA1</code> and <code>PA-440-HA2</code>:
+1. Navigate to <strong>Device &gt; Setup &gt; Operations &gt; Configuration Management</strong>.
+2. Click <strong>Export device state</strong> and save the <code>.tgz</code> bundle externally.
+   * <em>Why:</em> Unlike a standard XML config, Device State includes your running configuration plus certificates, keys, and local authentication data required for full disaster recovery.
+3. Click <strong>Save named configuration snapshot</strong> (e.g., <code>pre-upgrade-11.1.16-h8.xml</code>) to store a quick-restore point on the firewall's local flash, and click <strong>Export named configuration snapshot</strong> to save a copy locally on your PC.</p>
+<h3 id="step-3-verify-master-key-status">Step 3: Verify Master Key Status</h3>
+<ol>
+<li>Navigate to <strong>Device &gt; Master Key and Diagnostics</strong>.</li>
+<li>If using the default Master Key (<em>Auto Renew With Same Master Key: Disabled</em>), leave it untouched. Do not generate a new Master Key right before an upgrade unless required by policy.</li>
+</ol>
+<hr />
+<h2 id="4-phase-2-prepare-pan-os-image-disable-ha-preemption">4. Phase 2: Prepare PAN-OS Image &amp; Disable HA Preemption</h2>
+<h3 id="step-1-disable-preemptive-election-temporarily">Step 1: Disable Preemptive Election Temporarily</h3>
+<ol>
+<li>On <code>PA-440-HA1</code>, navigate to <strong>Device &gt; High Availability &gt; Election Settings</strong>.</li>
+<li>Check the <strong>Preemptive</strong> checkbox:</li>
+<li><strong>If Enabled:</strong> Uncheck <strong>Preemptive</strong>, click <strong>OK</strong>, and click <strong>Commit</strong> (this syncs automatically to <code>HA2</code>).</li>
+<li><strong>If Already Disabled:</strong> Leave it unchecked—no commit is needed.</li>
+<li><em>Why:</em> If Preemptive is enabled, a rebooted primary firewall will immediately force traffic back to itself before you have verified its interfaces, routes, and VPN tunnels.</li>
+</ol>
+<h3 id="step-2-refresh-software-catalog-download-target-image">Step 2: Refresh Software Catalog &amp; Download Target Image</h3>
+<ol>
+<li>On both <code>PA-440-HA1</code> and <code>PA-440-HA2</code>, navigate to <strong>Device &gt; Software</strong>.</li>
+<li>Click <strong>Check Now</strong> at the bottom-left to pull the latest PAN-OS catalog from Palo Alto's update server.</li>
+<li><em>Note:</em> Older hotfixes (e.g., <code>-h4</code>) are periodically superseded by newer cumulative Preferred hotfixes (e.g., <code>-h8</code>). Always select the latest Preferred release within your target train.</li>
+<li>Confirm <strong>Applications and Threats</strong> and <strong>Antivirus</strong> dynamic updates match on both units (<strong>Device &gt; Dynamic Updates</strong>).</li>
+<li>Click <strong>Download</strong> next to <code>11.1.16-h8</code> on both firewalls <em>(downloading does not impact traffic)</em>.</li>
+</ol>
+<hr />
+<h2 id="5-phase-3-upgrade-passive-firewall-pa-440-ha2-first">5. Phase 3: Upgrade Passive Firewall (<code>PA-440-HA2</code>) First</h2>
+<ol>
+<li>Log in to the Passive firewall (<code>PA-440-HA2</code> – <code>192.168.10.12</code>).</li>
+<li>Confirm on <strong>Dashboard &gt; High Availability</strong> that Local is <strong>Passive</strong>.</li>
+<li>Navigate to <strong>Device &gt; Software</strong>, locate <code>11.1.16-h8</code>, and click <strong>Install</strong>.</li>
+<li>When prompted to reboot <code>PA-440-HA2</code> upon installation completion, click <strong>Yes</strong>.</li>
+<li>Wait <strong>5–7 minutes</strong> for <code>PA-440-HA2</code> to reboot and come back online.</li>
+<li><em>Traffic Check:</em> During this entire reboot, <code>PA-440-HA1</code> continues forwarding all production traffic with zero interruption.</li>
+<li>Log back into <code>PA-440-HA2</code> and verify on <strong>Dashboard &gt; High Availability</strong>:</li>
+<li><strong>Local (HA2):</strong> Passive (Green)</li>
+<li><strong>Software Version:</strong> <code>11.1.16-h8</code> <em>(Note: PAN-OS Version will temporarily show Mismatch until HA1 is upgraded—this is expected).</em></li>
+<li><strong>Running Config:</strong> Synchronized (Green)</li>
+</ol>
+<hr />
+<h2 id="6-phase-4-controlled-failover-upgrade-primary-firewall-pa-440-ha1">6. Phase 4: Controlled Failover &amp; Upgrade Primary Firewall (<code>PA-440-HA1</code>)</h2>
+<h3 id="step-1-gracefully-suspend-pa-440-ha1">Step 1: Gracefully Suspend <code>PA-440-HA1</code></h3>
+<ol>
+<li>Log in to the Active firewall (<code>PA-440-HA1</code> – <code>192.168.10.11</code>).</li>
+<li>Navigate to <strong>Device &gt; High Availability &gt; Operational Commands</strong>.</li>
+<li>Click <strong>Suspend local device for high availability</strong> -&gt; <strong>OK</strong>.</li>
+<li><em>Why:</em> Manually suspending <code>HA1</code> hands off active sessions and triggers Gratuitous ARP updates in ~1–2 seconds before the OS shuts down.</li>
+</ol>
+<h3 id="step-2-verify-production-traffic-on-pa-440-ha2">Step 2: Verify Production Traffic on <code>PA-440-HA2</code></h3>
+<ol>
+<li>Switch to <code>PA-440-HA2</code> (<code>192.168.10.12</code>) and confirm <strong>Local (HA2)</strong> is now <strong>Active</strong>.</li>
+<li>Verify that WAN interfaces (<strong>Network &gt; Interfaces</strong>), static/dynamic routes (<strong>Network &gt; Virtual Routers &gt; More Runtime Stats</strong>), IPSec VPN tunnels (<strong>Network &gt; IPSec Tunnels</strong>), and outbound internet access are passing traffic cleanly on <code>11.1.16-h8</code>.</li>
+</ol>
+<h3 id="step-3-install-reboot-pa-440-ha1">Step 3: Install &amp; Reboot <code>PA-440-HA1</code></h3>
+<ol>
+<li>Return to <code>PA-440-HA1</code> (<code>192.168.10.11</code>) and navigate to <strong>Device &gt; Software</strong>.</li>
+<li>Click <strong>Install</strong> next to <code>11.1.16-h8</code>, and click <strong>Yes</strong> when prompted to reboot.</li>
+<li>Wait <strong>5–7 minutes</strong> for <code>PA-440-HA1</code> to reboot and come back online.</li>
+</ol>
+<hr />
+<h2 id="7-phase-5-restore-functional-state-post-upgrade-verification">7. Phase 5: Restore Functional State &amp; Post-Upgrade Verification</h2>
+<ol>
+<li>Log in to <code>PA-440-HA1</code> (<code>192.168.10.11</code>), navigate to <strong>Device &gt; High Availability &gt; Operational Commands</strong>, and click <strong>Make local device functional</strong> -&gt; <strong>OK</strong>.</li>
+<li><code>PA-440-HA1</code> rejoins the pair as <strong>Passive</strong>, while <code>PA-440-HA2</code> remains <strong>Active</strong>.</li>
+<li><em>(Optional – Fail Back to HA1 as Active)</em>: If standard operations require <code>HA1</code> to hold the Active role:</li>
+<li>On <code>PA-440-HA2</code>, click <strong>Suspend local device for high availability</strong> -&gt; <strong>OK</strong>.</li>
+<li>Wait <strong>~5 seconds</strong> for <code>PA-440-HA1</code> to transition to Active, then click <strong>Make local device functional</strong> -&gt; <strong>OK</strong> on <code>PA-440-HA2</code>.</li>
+<li><em>(If Applicable)</em> Re-enable <strong>Preemptive</strong> under <strong>Device &gt; High Availability &gt; Election Settings</strong> if it was enabled prior to the maintenance window, and click <strong>Commit</strong>.</li>
+</ol>
+<h3 id="final-verification-checklist-dashboard-high-availability">Final Verification Checklist (Dashboard &gt; High Availability)</h3>
+<ul>
+<li>Both firewalls show <strong>Software Version:</strong> <code>11.1.16-h8</code></li>
+<li><strong>PAN-OS Version:</strong> Match (Green)</li>
+<li><strong>Running Config:</strong> Synchronized (Green)</li>
+<li><strong>HA1 / HA2 / Heartbeat Links:</strong> All Up (Green)</li>
+<li>All WAN interfaces, IPSec tunnels, and end-user applications verified healthy.</li>
+</ul>
+<hr />
+<h2 id="8-rollback-procedure">8. Rollback Procedure</h2>
+<p>If an issue occurs during or after the upgrade:
+* <strong>Failure during <code>HA2</code> upgrade:</strong> <code>HA1</code> remains active on <code>11.1.16-h2</code> with zero user impact. Re-install <code>11.1.16-h2</code> on <code>HA2</code> via <strong>Device &gt; Software</strong> and reboot.
+* <strong>Failure after failing over to <code>HA2</code>:</strong> Click <strong>Make local device functional</strong> on <code>HA1</code>, then click <strong>Suspend local device for high availability</strong> on <code>HA2</code> to fail traffic back to <code>HA1</code> on <code>11.1.16-h2</code>. Downgrade <code>HA2</code> to <code>11.1.16-h2</code> and reboot.
+* <strong>Config Restore (if needed):</strong> Load the pre-change snapshot via <strong>Device &gt; Setup &gt; Operations &gt; Load named configuration snapshot</strong>, commit, and verify <strong>Running Config: Synchronized</strong>.</p>
+<div align="center" style="margin-top: 40px; opacity: 0.75; font-size: 0.85rem;">
+  <strong>Kalyan Cyber Networks</strong>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "navigation.tabs", "navigation.indexes"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
