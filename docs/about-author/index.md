@@ -96,10 +96,11 @@ I believe strong cybersecurity is impossible without mastering core networking f
 
 ## Connect With Me
 
-* **LinkedIn:** [Kalyan Reddy Marudi](https://www.linkedin.com/in/kalyanreddymarudii077/) — *Professional network, certifications & career updates*
-* **GitHub:** [kalyancybernetwork](https://github.com) — *Open-source documentation & repositories*
-* **Instagram (Tech & Networking Page):** [@kalyancybernetworks](https://instagram.com) — *Daily networking notes, firewall labs & video bites*
-* **Instagram (Personal):** [@urstruely_kalyann](https://instagram.com) — *Personal profile & everyday updates*
+* :fontawesome-brands-linkedin:{ style="color: #0A66C2; font-size: 1.2em; vertical-align: middle;" } **LinkedIn:** [Kalyan Reddy Marudi](https://linkedin.com) — *Professional network, certifications & career updates*
+* :fontawesome-brands-github:{ style="color: #ffffff; font-size: 1.2em; vertical-align: middle;" } **GitHub:** [kalyancybernetwork](https://github.com) — *Open-source documentation & repositories*
+* :fontawesome-brands-youtube:{ style="color: #FF0000; font-size: 1.2em; vertical-align: middle;" } **YouTube:** [@kalyancybernetworks](https://www.youtube.com/@kalyancybernetworks) — *Random tech uploads, lab demos & configuration walkthroughs*
+* :fontawesome-brands-instagram:{ style="color: #E4405F; font-size: 1.2em; vertical-align: middle;" } **Instagram (Tech & Networking Page):** [@kalyancybernetworks](https://instagram.com) — *Daily networking notes, firewall labs & video bites*
+* :fontawesome-brands-instagram:{ style="color: #E4405F; font-size: 1.2em; vertical-align: middle;" } **Instagram (Personal):** [@urstruely_kalyann](https://instagram.com) — *Personal profile & everyday updates*
 
 <div align="center" style="margin-top: 40px; opacity: 0.75; font-size: 0.85rem;">
   <strong>Kalyan Cyber Networks</strong>
