@@ -39,9 +39,6 @@
 }
 
 /* Clean dark background by default so reading documents/guides is distraction-free */
-.md-main {
-  background: #090c12 !important;
-}
 
 /* Lighter translucent glass effect on cards with bolder titles */
 .md-typeset .grid.cards > ul > li,
@@ -64,4 +61,10 @@
   letter-spacing: -0.5px;
   color: #ffffff !important;
   text-shadow: 0 3px 12px rgba(0, 0, 0, 0.85);
+}
+
+/* Pure dark background for all sub-pages and reading guides */
+.md-main {
+  background-color: #090c12 !important;
+  background-image: none !important;
 }
