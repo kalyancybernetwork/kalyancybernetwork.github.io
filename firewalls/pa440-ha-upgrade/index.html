@@ -1883,11 +1883,13 @@
 <li><strong>HA1 / HA2 / Heartbeat Backup Links:</strong> All Up (Green)</li>
 </ol>
 <h3 id="step-2-export-full-backups-on-both-firewalls">Step 2: Export Full Backups on Both Firewalls</h3>
-<p>Perform these steps on <strong>both</strong> <code>PA-440-HA1</code> and <code>PA-440-HA2</code>:
-1. Navigate to <strong>Device &gt; Setup &gt; Operations &gt; Configuration Management</strong>.
-2. Click <strong>Export device state</strong> and save the <code>.tgz</code> bundle externally.
-   * <em>Why:</em> Unlike a standard XML config, Device State includes your running configuration plus certificates, keys, and local authentication data required for full disaster recovery.
-3. Click <strong>Save named configuration snapshot</strong> (e.g., <code>pre-upgrade-11.1.16-h8.xml</code>) to store a quick-restore point on the firewall's local flash, and click <strong>Export named configuration snapshot</strong> to save a copy locally on your PC.</p>
+<p>Perform these steps on <strong>both</strong> <code>PA-440-HA1</code> and <code>PA-440-HA2</code>:</p>
+<ol>
+<li>Navigate to <strong>Device &gt; Setup &gt; Operations &gt; Configuration Management</strong>.</li>
+<li>Click <strong>Export device state</strong> and save the <code>.tgz</code> bundle externally.</li>
+<li><em>Why:</em> Unlike a standard XML config, Device State includes your running configuration plus certificates, keys, and local authentication data required for full disaster recovery.</li>
+<li>Click <strong>Save named configuration snapshot</strong> (e.g., <code>pre-upgrade-11.1.16-h8.xml</code>) to store a quick-restore point on the firewall's local flash, and click <strong>Export named configuration snapshot</strong> to save a copy locally on your PC.</li>
+</ol>
 <h3 id="step-3-verify-master-key-status">Step 3: Verify Master Key Status</h3>
 <ol>
 <li>Navigate to <strong>Device &gt; Master Key and Diagnostics</strong>.</li>
@@ -1965,10 +1967,12 @@
 </ul>
 <hr />
 <h2 id="8-rollback-procedure">8. Rollback Procedure</h2>
-<p>If an issue occurs during or after the upgrade:
-* <strong>Failure during <code>HA2</code> upgrade:</strong> <code>HA1</code> remains active on <code>11.1.16-h2</code> with zero user impact. Re-install <code>11.1.16-h2</code> on <code>HA2</code> via <strong>Device &gt; Software</strong> and reboot.
-* <strong>Failure after failing over to <code>HA2</code>:</strong> Click <strong>Make local device functional</strong> on <code>HA1</code>, then click <strong>Suspend local device for high availability</strong> on <code>HA2</code> to fail traffic back to <code>HA1</code> on <code>11.1.16-h2</code>. Downgrade <code>HA2</code> to <code>11.1.16-h2</code> and reboot.
-* <strong>Config Restore (if needed):</strong> Load the pre-change snapshot via <strong>Device &gt; Setup &gt; Operations &gt; Load named configuration snapshot</strong>, commit, and verify <strong>Running Config: Synchronized</strong>.</p>
+<p>If an issue occurs during or after the upgrade:</p>
+<ul>
+<li><strong>Failure during <code>HA2</code> upgrade:</strong> <code>HA1</code> remains active on <code>11.1.16-h2</code> with zero user impact. Re-install <code>11.1.16-h2</code> on <code>HA2</code> via <strong>Device &gt; Software</strong> and reboot.</li>
+<li><strong>Failure after failing over to <code>HA2</code>:</strong> Click <strong>Make local device functional</strong> on <code>HA1</code>, then click <strong>Suspend local device for high availability</strong> on <code>HA2</code> to fail traffic back to <code>HA1</code> on <code>11.1.16-h2</code>. Downgrade <code>HA2</code> to <code>11.1.16-h2</code> and reboot.</li>
+<li><strong>Config Restore (if needed):</strong> Load the pre-change snapshot via <strong>Device &gt; Setup &gt; Operations &gt; Load named configuration snapshot</strong>, commit, and verify <strong>Running Config: Synchronized</strong>.</li>
+</ul>
 <div align="center" style="margin-top: 40px; opacity: 0.75; font-size: 0.85rem;">
   <strong>Kalyan Cyber Networks</strong>
 </div>
