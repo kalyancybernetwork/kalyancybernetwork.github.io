@@ -1,3 +1,12 @@
+<style>
+  .md-main {
+    background-image: linear-gradient(rgba(10, 14, 24, 0.28), rgba(10, 14, 24, 0.28)), url("../assets/bg.jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+  }
+</style>
+
 # Switching
 
 Select a category from the left menu or below to explore:
